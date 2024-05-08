@@ -23,11 +23,13 @@ class Clock(object):
 
 
 def main():
+    count = 30
     clock = Clock(23, 59, 58)
-    while True:
+    while count > 0:
         print(clock.show())
         sleep(1)
         clock.run()
+        count -= 1
 
 
 if __name__ == '__main__':
