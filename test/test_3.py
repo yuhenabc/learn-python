@@ -1,16 +1,14 @@
 def inc(x):
-    return x + 1
+    return x + 3
 
 
 def dec(x):
-    return x - 1
+    return x - 3
 
 
-def test_inc():
-    print("test_inc")
-    assert inc(300) == 301
+def test_3_inc():
+    assert inc(300) == 303
 
 
-def test_dec():
-    print("test_dec")
-    assert dec(300) == 299
+def test_3_dec():
+    assert dec(300) == 297
