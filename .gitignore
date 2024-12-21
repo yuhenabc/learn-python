@@ -4,8 +4,8 @@
 
 # Caches
 **/__pycache__
+**/.pytest_cache
 
 # Enviroments
 venv
 .venv
-
